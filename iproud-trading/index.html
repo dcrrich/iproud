@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <title>iProud Trading</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">iP</span><div><strong>iProud</strong><small>TRADING</small></div></div>
+      <div class="member-label">MEMBER WORKSPACE</div>
+      <nav id="navigation" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview">▦ <span>Overview</span></button>
+        <button class="nav-item" data-page="market">⌁ <span>Market Intelligence</span></button>
+        <button class="nav-item" data-page="risk">◈ <span>Risk Management</span></button>
+        <button class="nav-item" data-page="planner">☷ <span>Trade Planning</span></button>
+        <button class="nav-item" data-page="journal">▤ <span>Trading Journal</span></button>
+        <button class="nav-item" data-page="signals">⌖ <span>Signal Centre</span></button>
+        <button class="nav-item" data-page="coach">✧ <span>AI Trading Coach</span></button>
+        <button class="nav-item" data-page="calendar">▦ <span>Economic Calendar</span></button>
+        <button class="nav-item" data-page="performance">◫ <span>Performance Centre</span></button>
+        <button class="nav-item" data-page="network">◎ <span>Trading Network</span></button>
+      </nav>
+      <div class="sidebar-note"><span class="status-dot"></span> Learning workspace<br/><small>Analysis & alerts only</small></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="mobileMenu" class="mobile-menu" aria-label="Open menu">☰</button>
+        <div><div class="eyebrow">TRADING WORKSPACE</div><h1 id="pageTitle">Overview</h1></div>
+        <div class="top-actions"><span class="demo-pill">DEMO MODE</span><div class="avatar">IP</div></div>
+      </header>
+      <section id="pageContent" class="content" aria-live="polite"></section>
+      <footer>iProud Trading · Education and analysis tools · Trading involves risk. No profit is guaranteed.</footer>
+    </main>
+  </div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
